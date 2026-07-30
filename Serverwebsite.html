@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FiskServer - Minecraft Server</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 700px;
+            width: 100%;
+            background: #1e1e1e;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+            border-top: 5px solid #4CAF50;
+        }
+        h1 {
+            color: #ffffff;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+        .tagline {
+            text-align: center;
+            color: #aaa;
+            margin-bottom: 25px;
+        }
+        .card {
+            background: #2a2a2a;
+            padding: 18px 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        .card h2 {
+            color: #4CAF50;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        .ip-box {
+            background: #000;
+            padding: 10px 15px;
+            border-radius: 6px;
+            font-family: monospace;
+            font-size: 1.1rem;
+            color: #FFD700;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .btn {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+            line-height: 1.6;
+        }
+        .owner-badge {
+            color: #FF5722;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>⚡ FiskServer ⚡</h1>
+    <p class="tagline">The Ultimate Superhero Survival World</p>
+
+    <div class="card">
+        <h2>🌐 Server Connection</h2>
+        <p><strong>Server Address:</strong></p>
+        <div class="ip-box" id="serverIp">FiskServer.aternos.me</div><br>
+        <button class="btn" onclick="copyIP()">Copy IP Address</button>
+    </div>
+
+    <div class="card">
+        <h2>ℹ️ Server Details</h2>
+        <p><strong>Owner:</strong> <span class="owner-badge">InvincibleVRYT</span></p>
+        <p><strong>Minecraft Version:</strong> 1.7.10 (Forge)</p>
+    </div>
+
+    <div class="card">
+        <h2>🦸 Mod List & Features</h2>
+        <ul>
+            <li><strong>Fisk's Superheroes:</strong> Craft suits, unlock superpowers, build suit fabricators, and collect Vibranium & Kryptonite.</li>
+            <li><strong>Hero
